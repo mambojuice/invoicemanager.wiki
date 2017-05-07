@@ -9,9 +9,9 @@ InvoiceManager is a django app for managing clients and generating invoices. Cur
 * Pretty UI (Bootstrap)
 
 ## Instructions
-* Installation instructions
-* User instructions
+* [Installation instructions](https://github.com/mambojuice/invoicemanager/blob/master/README.md)
+* [User instructions](https://github.com/mambojuice/invoicemanager/wiki/Instructions_UserGuide)
 
 ## Roadmap
-* Current issues
-* Missing features
+* [Current issues](https://github.com/mambojuice/invoicemanager/issues)
+* [Missing features(https://github.com/mambojuice/invoicemanager/wiki/Roadmap_Features)
