@@ -4,6 +4,9 @@ The following features must be developed before InvoiceManager can be considered
 * User roles: regular user, admin
 * Configurable settings (if user is an admin)
   * Tweak invoice print layout
-  * Change interface theme/upload logo?
 * Auditing
 * Audit reports (for admin users)
+
+# Potential Features
+* Change UI theme
+* Upload custom logo
