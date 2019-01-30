@@ -1,0 +1,1 @@
+* [Invoice deletion options] - Details in https://github.com/mambojuice/invoicemanager/issues/5
